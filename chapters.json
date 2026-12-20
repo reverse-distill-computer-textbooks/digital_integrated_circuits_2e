@@ -1,0 +1,127 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "From devices to systems",
+    "part": "Orientation"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. What makes a digital chip good?",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. From geometry to fabricated parts",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Insert A. Lay out the circuit and check what was built",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. The devices underneath logic",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Insert B. Make circuit simulation falsifiable",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Interconnect is an electrical component",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. The inverter as a design yardstick",
+    "part": "Part II · Circuits"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Logic families and their circuit costs",
+    "part": "Part II · Circuits"
+  },
+  {
+    "file": "docs/app-c.md",
+    "title": "Insert C. Choosing a simulation abstraction for a complex gate",
+    "part": "Part II · Circuits"
+  },
+  {
+    "file": "docs/app-d.md",
+    "title": "Insert D. Layout for complex complementary gates",
+    "part": "Part II · Circuits"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Circuit structures that hold a bit",
+    "part": "Part II · Circuits"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Selecting an implementation platform",
+    "part": "Part III · Systems"
+  },
+  {
+    "file": "docs/app-e.md",
+    "title": "Insert E. Characterizing logic and storage cells",
+    "part": "Part III · Systems"
+  },
+  {
+    "file": "docs/app-f.md",
+    "title": "Insert F. Synthesis translates intent into cells",
+    "part": "Part III · Systems"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Interconnect as a circuit",
+    "part": "Part III · Systems"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Time, clocks, and crossings",
+    "part": "Part III · Systems"
+  },
+  {
+    "file": "docs/app-g.md",
+    "title": "Insert G: Verify the design before fabrication",
+    "part": "Part III · Systems"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Building arithmetic datapaths",
+    "part": "Part III · Systems"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Designing memory and regular arrays",
+    "part": "Part III · Systems"
+  },
+  {
+    "file": "docs/app-h.md",
+    "title": "Insert H: Validate and test manufactured circuits",
+    "part": "Part III · Systems"
+  },
+  {
+    "file": "docs/labs.md",
+    "title": "Circuit estimation labs",
+    "part": "Practice and references"
+  },
+  {
+    "file": "docs/rtl.md",
+    "title": "RTL lab: pipelined carry selection",
+    "part": "Practice and references"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Checks before trusting a circuit model",
+    "part": "Practice and references"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and source record",
+    "part": "Practice and references"
+  }
+]

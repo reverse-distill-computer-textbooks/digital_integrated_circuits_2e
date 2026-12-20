@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 745 208" role="img" aria-labelledby="title desc">
+<title id="title">Three views of one signal path</title><desc id="desc">Devices define currents and charges, cells define arcs and loading, and the clocked system defines when values must arrive.</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="7" refX="7" refY="3" orient="auto"><path d="M0 0l8 3-8 3z" fill="#325d65"/></marker></defs>
+<rect width="745" height="208" fill="#eef8f7" rx="15"/>
+<g fill="#fff" stroke="#769498"><rect x="22" y="62" width="201" height="109" rx="9"/><rect x="272" y="62" width="201" height="109" rx="9"/><rect x="522" y="62" width="201" height="109" rx="9"/></g>
+<g stroke="#325d65" stroke-width="3" marker-end="url(#arr)"><path d="M228 113h37"/><path d="M478 113h37"/></g>
+<g font-family="sans-serif" text-anchor="middle" fill="#163a46"><text x="372" y="42" font-size="24" font-weight="bold">One path, three useful abstractions</text><text x="122" y="104" font-size="20" font-weight="bold">Device</text><text x="122" y="139" font-size="15">current and charge</text><text x="372" y="104" font-size="20" font-weight="bold">Cell and wire</text><text x="372" y="139" font-size="15">delay, slew and load</text><text x="622" y="104" font-size="20" font-weight="bold">Clocked system</text><text x="622" y="139" font-size="15">setup and hold</text></g>
+</svg>
